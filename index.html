@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daya General Hospital - Excellence in Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>Emergency: 0487 2323000</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Emergency Services</span>
+                    </div>
+                </div>
+                <div class="header-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <div class="brand-logos">
+                        <img src="./1st logo.png" alt="Accreditation Logo 1" class="accreditation-logo">
+                        <img src="./2nd logo.png" alt="Accreditation Logo 2" class="accreditation-logo">
+                        <img src="./3rd logo.png" alt="Accreditation Logo 3" class="accreditation-logo">
+                        <img src="./4th logo.png" alt="Accreditation Logo 4" class="accreditation-logo">
+                        <img src="./5th logo.png" alt="Accreditation Logo 5" class="accreditation-logo">
+                    </div>
+                    <div class="main-logo">
+                        <img src="./daya-logo.png" alt="Daya General Hospital" class="daya-logo">
+                    </div>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#doctors" class="nav-link">Doctors</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <button class="btn-appointment" onclick="scrollToSection('appointment')">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Appointment
+                    </button>
+                </div>
+                
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Excellence in</span>
+                        <span class="title-highlight">Healthcare</span>
+                    </h1>
+                    <p class="hero-description">
+                        Providing world-class healthcare services with compassion, innovation, and excellence. 
+                        Our team of specialized doctors delivers quality and affordable healthcare to every patient.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">250</span>
+                            <span class="stat-label">Hospital Beds</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">29</span>
+                            <span class="stat-label">Specialties</span>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="btn-primary" onclick="scrollToSection('appointment')">
+                            <i class="fas fa-calendar-plus"></i>
+                            Book Appointment
+                        </button>
+                        <button class="btn-secondary" onclick="scrollToSection('services')">
+                            <i class="fas fa-stethoscope"></i>
+                            Our Services
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image">
+                        <img src="./hospital logo.jpg" alt="Daya General Hospital Building">
+                    </div>
+                    <div class="hero-badges">
+                        <div class="badge">
+                            <i class="fas fa-award"></i>
+                            <span>NABH Accredited</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-certificate"></i>
+                            <span>ISO Certified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Our Services</div>
+                <h2 class="section-title">Centers of Excellence</h2>
+                <p class="section-subtitle">Comprehensive healthcare services delivered with precision and care</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-medical"></i>
+                    </div>
+                    <h3>Laparoscopic Surgery</h3>
+                    <p>Minimally invasive surgical procedures with advanced technology and expert surgeons</p>
+                    <div class="service-features">
+                        <span class="feature">Advanced Technology</span>
+                        <span class="feature">Expert Surgeons</span>
+                        <span class="feature">Quick Recovery</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Cardiology</h3>
+                    <p>Comprehensive cardiac care with state-of-the-art diagnostic and treatment facilities</p>
+                    <div class="service-features">
+                        <span class="feature">ECG & Echo</span>
+                        <span class="feature">Cardiac Surgery</span>
+                        <span class="feature">Rehabilitation</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Neuroscience</h3>
+                    <p>Advanced neurological care with cutting-edge technology and specialized expertise</p>
+                    <div class="service-features">
+                        <span class="feature">Brain Surgery</span>
+                        <span class="feature">Neurology</span>
+                        <span class="feature">Rehabilitation</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Gastroenterology</h3>
+                    <p>Comprehensive digestive health care with medical and surgical gastroenterology</p>
+                    <div class="service-features">
+                        <span class="feature">Endoscopy</span>
+                        <span class="feature">Surgery</span>
+                        <span class="feature">Treatment</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <h3>Orthopedics</h3>
+                    <p>Advanced orthopedic care including knee replacement and joint surgeries</p>
+                    <div class="service-features">
+                        <span class="feature">Joint Replacement</span>
+                        <span class="feature">Sports Medicine</span>
+                        <span class="feature">Rehabilitation</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-procedures"></i>
+                    </div>
+                    <h3>Critical Care</h3>
+                    <p>24/7 intensive care with advanced life support systems and expert medical team</p>
+                    <div class="service-features">
+                        <span class="feature">ICU Care</span>
+                        <span class="feature">Ventilation</span>
+                        <span class="feature">Monitoring</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Our Team</div>
+                <h2 class="section-title">Expert Medical Professionals</h2>
+                <p class="section-subtitle">Meet our distinguished team of specialized doctors</p>
+            </div>
+            
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./arun s.jpg" alt="Dr. Arun S Nair">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">Surgical Gastroenterology</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Arun S Nair</h3>
+                        <p class="doctor-qualification">MBBS, MS, FNB</p>
+                        <p class="doctor-specialty">Surgical Gastroenterology</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Fellowship</span>
+                            <span class="credential">Specialist</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./abdul.jpg" alt="Dr. Abdul Azeez. V K">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">General Surgery</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Abdul Azeez. V K</h3>
+                        <p class="doctor-qualification">MBBS, MS</p>
+                        <p class="doctor-specialty">General Surgery</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Surgeon</span>
+                            <span class="credential">Expert</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./asha kishore.jpg" alt="Dr. Asha Kishore">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">Dermatology</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Asha Kishore</h3>
+                        <p class="doctor-qualification">MBBS, MD</p>
+                        <p class="doctor-specialty">Dermatology</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Dermatologist</span>
+                            <span class="credential">Specialist</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./balu" alt="Dr. Balumohan M">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">Neurology</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Balumohan M</h3>
+                        <p class="doctor-qualification">MBBS, MS, MCh</p>
+                        <p class="doctor-specialty">Neurology</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Neurosurgeon</span>
+                            <span class="credential">Expert</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./fazil.jpg" alt="Dr. C P Fazil Abubakar">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">Critical Care</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. C P Fazil Abubakar</h3>
+                        <p class="doctor-qualification">MBBS, MD, DNB, MRCP(UK), IDCCM, EDIC</p>
+                        <p class="doctor-specialty">Internal Medicine & Critical Care</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Intensivist</span>
+                            <span class="credential">UK Certified</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./iqbal.jpg" alt="Dr. P T Iqbal">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">Cardiology</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. P T Iqbal</h3>
+                        <p class="doctor-qualification">MBBS, MD, DM</p>
+                        <p class="doctor-specialty">Cardiology</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Cardiologist</span>
+                            <span class="credential">Specialist</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./jain.jpg" alt="Dr. Jain Chimmen">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">Ophthalmology</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Jain Chimmen</h3>
+                        <p class="doctor-qualification">MBBS, DO</p>
+                        <p class="doctor-specialty">Ophthalmology</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Eye Specialist</span>
+                            <span class="credential">Surgeon</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./leelamani.jpg" alt="Dr. Leelamani A">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">Obstetrics & Gynecology</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Leelamani A</h3>
+                        <p class="doctor-qualification">MBBS, DNB</p>
+                        <p class="doctor-specialty">Obstetrics & Gynecology</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Gynecologist</span>
+                            <span class="credential">Specialist</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./raveen.jpg" alt="Dr. Raveendran T K">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">Pulmonology</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Raveendran T K</h3>
+                        <p class="doctor-qualification">MBBS, MD(Chest) DTCD</p>
+                        <p class="doctor-specialty">Pulmonology</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Pulmonologist</span>
+                            <span class="credential">Expert</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="./arun c.jpg" alt="Dr. Arun C">
+                        <div class="doctor-overlay">
+                            <div class="doctor-specialty">Nephrology</div>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Arun C</h3>
+                        <p class="doctor-qualification">MBBS, MD(GM), DM(NEPHRO)</p>
+                        <p class="doctor-specialty">Nephrology</p>
+                        <div class="doctor-credentials">
+                            <span class="credential">Nephrologist</span>
+                            <span class="credential">Specialist</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="section-badge">About Us</div>
+                    <h2 class="section-title">Daya General Hospital</h2>
+                    <p class="about-description">
+                        Daya General Hospital has emerged as one of the most trusted names in healthcare in Kerala over the last 2 decades. 
+                        Our commitment to delivering the highest quality and safest care possible at affordable rates has made us the preferred 
+                        choice for people from all walks of life.
+                    </p>
+                    <p class="about-description">
+                        With modern infrastructure and state-of-the-art facilities spanning 190,000 sq.ft, our 250-bedded hospital offers 
+                        comprehensive services including General & Laparoscopic Surgery, Internal Medicine, Critical Care, Cardiology, 
+                        Orthopedics, Knee Replacement Surgery, Renal Transplantation, Robotic Surgery, Advanced Neurosurgical Procedures, 
+                        and Pain Management Clinics.
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-hospital"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>14</h3>
+                                <p>Operation Theatres</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>20,000+</h3>
+                                <p>Patients/Month</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-procedures"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>1,500+</h3>
+                                <p>Surgeries/Month</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-stethoscope"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>29</h3>
+                                <p>Specialties</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-image">
+                        <img src="./hospital1.jpg" alt="Daya General Hospital Interior">
+                    </div>
+                    <div class="about-location">
+                        <div class="location-info">
+                            <h4>Strategic Location</h4>
+                            <p>Located in the cultural capital of Kerala, Thrissur, just 1 hour 20 minutes from Cochin International Airport and 15 minutes from Thrissur Railway Station.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment">
+        <div class="container">
+            <div class="appointment-content">
+                <div class="appointment-info">
+                    <div class="section-badge">Book Appointment</div>
+                    <h2 class="section-title">Schedule Your Visit</h2>
+                    <p class="section-subtitle">Get the care you deserve with our easy appointment booking system</p>
+                    
+                    <div class="appointment-features">
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Quick Response</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Flexible Scheduling</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-user-md"></i>
+                            <span>Expert Doctors</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="appointment-form">
+                    <form id="appointmentForm" class="form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Preferred Date *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="department">Department *</label>
+                                <select id="department" name="department" required>
+                                    <option value="">Select Department</option>
+                                    <option value="general">General & Laparoscopic Surgery</option>
+                                    <option value="cardiology">Cardiology</option>
+                                    <option value="neuroscience">Neuroscience</option>
+                                    <option value="gastroenterology">Gastroenterology</option>
+                                    <option value="orthopedics">Orthopedics & Knee Replacement</option>
+                                    <option value="criticalcare">Internal Medicine & Critical Care</option>
+                                    <option value="dermatology">Dermatology</option>
+                                    <option value="ophthalmology">Ophthalmology</option>
+                                    <option value="gynecology">Obstetrics & Gynecology</option>
+                                    <option value="pulmonology">Pulmonology</option>
+                                    <option value="nephrology">Nephrology</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="doctor">Preferred Doctor</label>
+                                <select id="doctor" name="doctor">
+                                    <option value="">Any Available Doctor</option>
+                                    <option value="dr-arun-nair">Dr. Arun S Nair</option>
+                                    <option value="dr-abdul-azeez">Dr. Abdul Azeez. V K</option>
+                                    <option value="dr-asha-kishore">Dr. Asha Kishore</option>
+                                    <option value="dr-balumohan">Dr. Balumohan M</option>
+                                    <option value="dr-fazil">Dr. C P Fazil Abubakar</option>
+                                    <option value="dr-iqbal">Dr. P T Iqbal</option>
+                                    <option value="dr-jain">Dr. Jain Chimmen</option>
+                                    <option value="dr-leelamani">Dr. Leelamani A</option>
+                                    <option value="dr-raveendran">Dr. Raveendran T K</option>
+                                    <option value="dr-arun-c">Dr. Arun C</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Additional Notes</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Please describe your symptoms or reason for visit..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Book Appointment
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Contact Us</div>
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">We're here to help with all your healthcare needs</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>Daya General Hospital & Speciality Surgical Centre<br>
+                            Near Viyyur Bridge, Thrissur<br>
+                            Kerala – 680 022</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone Numbers</h3>
+                            <p><strong>For Booking:</strong> +91-487-2475100</p>
+                            <p><strong>Emergency:</strong> 0487 2323000</p>
+                            <p><strong>Ambulance:</strong> +91-9544411141</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>info@dayageneralhospital.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Operating Hours</h3>
+                            <p><strong>24 Hours Hotline:</strong> 0487-2475100</p>
+                            <p>Emergency services available 24/7</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a23e28c1191%3A0x49f75d3281df052a!2s150%20Park%20Row%2C%20New%20York%2C%20NY%2010007!5e0!3m2!1sen!2sus!4v1640995200000!5m2!1sen!2sus" 
+                                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="./daya-logo.png" alt="Daya General Hospital" class="footer-logo">
+                        <h3>Daya General Hospital</h3>
+                    </div>
+                    <p>Providing exceptional healthcare services with compassion and excellence for over two decades.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#services">Cardiology</a></li>
+                        <li><a href="#services">Internal Medicine</a></li>
+                        <li><a href="#services">Ophthalmology</a></li>
+                        <li><a href="#services">Orthopedics</a></li>
+                        <li><a href="#services">General Surgery</a></li>
+                        <li><a href="#services">Gastroenterology</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#doctors">Our Doctors</a></li>
+                        <li><a href="#appointment">Book Appointment</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Patient Portal</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Emergency Contact</h4>
+                    <div class="emergency-info">
+                        <div class="emergency-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Emergency</strong>
+                                <p>0487 2323000</p>
+                            </div>
+                        </div>
+                        <div class="emergency-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p>info@dayageneralhospital.com</p>
+                            </div>
+                        </div>
+                        <div class="emergency-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>24/7 Services</strong>
+                                <p>Always Available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Daya General Hospital. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+</html>
